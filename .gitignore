@@ -1,0 +1,15 @@
+# Données génomiques — ne jamais mettre sur GitHub
+*.tsv
+*.tsv.gz
+*.gz
+*.zip
+
+# Fichiers temporaires
+test*
+~$*
+*.xlsx
+
+# Dossiers externes
+ukb-postqc-ldsc/
+ukb-postqc-ldsc-main/
+EPI-EMMAX/
